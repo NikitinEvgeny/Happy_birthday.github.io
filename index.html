@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="css/css.css">
+  <title>С Днём Рождения, Софа!</title>
+</head>
+<body>
+  <div class="container">
+    <!-- Экран приветствия -->
+    <div id="welcome-screen" class="card">
+      <h1>С Днём Рождения, Софа! 🎂</h1>
+      <p>Готова пройти увлекательный семейный квест?</p>
+      <button id="start-button">Начать игру!</button>
+    </div>
+
+    <!-- Игровой экран -->
+    <div id="game-screen" class="card hidden">
+      <div class="progress-bar">
+        <div id="progress" class="progress"></div>
+      </div>
+      <h2 id="level-title">Уровень 1: что показывает Рома?</h2>
+      <img id="level-image" class="photo" src="img/1.jpg">
+      <div id="level-content"></div>
+      <div id="result-message" class="result-message"></div>
+      <div>
+        <button id="next-button" class="hidden">Дальше →</button>
+        <button id="finish-button" class="hidden">Завершить квест!</button>
+      </div>
+    </div>
+
+    <!-- Финальный экран -->
+    <div id="final-screen" class="card hidden">
+      <h2>Ура,ты прошла квест! 🎉</h2>
+      <p>С днм Рождения любимая дочка!</p>
+      <img id="level-image" class="photo" src="img/image.jpeg">
+      <p><i>С любовью, твоя семья ❤️</i></p>
+      <button id="restart-button">Пройти ещё раз</button>
+    </div>
+  </div>
+
+  <div id="balloons-container"></div>
+
+   <script src="js/js.js" ></script>
+</body>
+</html>
